@@ -1,8 +1,10 @@
 ---
+nav: true
+nav_order: 6
 layout: book-shelf
 title: bookshelf
 permalink: /books/
-nav: false
+nav: true
 collection: books
 ---
 

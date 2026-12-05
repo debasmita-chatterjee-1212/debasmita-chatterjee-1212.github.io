@@ -12,17 +12,17 @@ Beyond research: the things I watch, read and rewatch.
 
 Come yell at me if you love any of these.
 
-<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin-top:1.5rem;">
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:40px; margin-top:1.5rem;">
   <div style="width:200px; text-align:center;">
-    <img src="{{ '/assets/img/comfort/lego-batman.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:200px; object-fit:cover; object-position:center top; display:block;" alt="The Lego Batman Movie" onerror="this.style.display='none'">
+    <img src="{{ '/assets/img/comfort/lego-batman.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:auto; display:block;" alt="The Lego Batman Movie" onerror="this.style.display='none'">
     <p class="mt-2 mb-0"><small class="text-muted">MOVIE</small><br><strong>The Lego Batman Movie</strong></p>
   </div>
   <div style="width:200px; text-align:center;">
-    <img src="{{ '/assets/img/comfort/gintama.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:200px; object-fit:cover; object-position:center top; display:block;" alt="Gintama" onerror="this.style.display='none'">
+    <img src="{{ '/assets/img/comfort/gintama.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:auto; display:block;" alt="Gintama" onerror="this.style.display='none'">
     <p class="mt-2 mb-0"><small class="text-muted">ANIME</small><br><strong>Gintama</strong></p>
   </div>
   <div style="width:200px; text-align:center;">
-    <img src="{{ '/assets/img/comfort/pather-panchali.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:200px; object-fit:cover; object-position:center top; display:block;" alt="Pather Panchali" onerror="this.style.display='none'">
+    <img src="{{ '/assets/img/comfort/pather-panchali.jpg' | relative_url }}" class="rounded z-depth-1" style="width:200px; height:auto; display:block;" alt="Pather Panchali" onerror="this.style.display='none'">
     <p class="mt-2 mb-0"><small class="text-muted">BOOK</small><br><strong>Pather Panchali</strong></p>
   </div>
 </div>

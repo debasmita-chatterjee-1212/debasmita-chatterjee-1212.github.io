@@ -23,10 +23,10 @@ cv:
 
     Experience:
       - company: Sorbonne University
-        position: Research Assistant
+        position: "DUPE-Sim: Navigation on Dynamic, Uncertain Terrain"
         start_date: 2024
         end_date: 2026
-        summary: "DUPE-Sim: Navigation on Dynamic, Uncertain Terrain"
+        summary: "Sorbonne University"
         highlights:
           - "Designed and conducted a factorial experimental study of how LiDAR sensor degradation affects dynamic-point removal and mapping performance across varying scene dynamics."
           - "Reproduced and benchmarked existing dynamic-point removal and LiDAR odometry methods on real-world datasets, simulating dynamic scenes based on real-world dataset characteristics."

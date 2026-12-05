@@ -2,8 +2,8 @@
 layout: page
 title: "DUPE-Sim: Navigation on Dynamic, Uncertain Terrain"
 description: "Sorbonne Université (2024-2026)"
-img: assets/img/dupe/outdoor-terrain.png
-importance: 7
+img: assets/img/dupe/dupe-card.png
+importance: 1
 category: autonomy
 github: https://github.com/debasmita-chatterjee-1212/DUPE-Sim
 ---

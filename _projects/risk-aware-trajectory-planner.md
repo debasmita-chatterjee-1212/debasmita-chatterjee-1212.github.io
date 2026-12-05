@@ -3,7 +3,7 @@ layout: page
 title: Risk-Aware Trajectory Planner
 description: "IIT Kharagpur (2021)"
 img: assets/img/risk-aware/dashboard.png
-importance: 3
+importance: 4
 category: autonomy
 github: https://github.com/debasmita-chatterjee-1212/risk_aware_planner
 ---

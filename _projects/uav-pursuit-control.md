@@ -3,7 +3,7 @@ layout: page
 title: Vision-Based UAV Pursuit Control
 description: "University of Alberta (2022)"
 img: assets/img/uav/annotation-keypoints-1.png
-importance: 6
+importance: 2
 category: autonomy
 github: https://github.com/debasmita-chatterjee-1212/uav_pursuit_control
 ---

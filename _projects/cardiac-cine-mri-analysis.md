@@ -3,7 +3,7 @@ layout: page
 title: Cardiac Cine-MRI Analysis and Classification
 description: "University of Warwick (2022)"
 img: assets/img/mri/lv-contour-chanvese.png
-importance: 4
+importance: 6
 category: biomedical
 github: https://github.com/debasmita-chatterjee-1212/cardiac-cine-mri-analysis
 ---

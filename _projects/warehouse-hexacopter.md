@@ -3,7 +3,7 @@ layout: page
 title: Autonomous Indoor Hexacopter for Warehouse Operations
 description: "Flipkart GRiD 2.0 Robotics Challenge (2020)"
 img: assets/img/hexacopter/hexacopter-cad.png
-importance: 2
+importance: 3
 category: autonomy
 ---
 

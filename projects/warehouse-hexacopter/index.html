@@ -1,0 +1,166 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Autonomous Indoor Hexacopter for Warehouse Operations | Debasmita Chatterjee </title> <meta name="author" content="Debasmita Chatterjee"> <meta name="description" content="Flipkart GRiD 2.0 Robotics Challenge (2020)"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://debasmita-chatterjee-1212.github.io/projects/warehouse-hexacopter/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Debasmita</span> Chatterjee </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/books/">bookshelf </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Autonomous Indoor Hexacopter for Warehouse Operations</h1> <p class="post-description">Flipkart GRiD 2.0 Robotics Challenge (2020)</p> </header> <article> <p><strong>Flipkart GRiD 2.0 Robotics Challenge, semi-finalist (2020).</strong> Team project at IIT Kharagpur.</p> <h2 id="the-problem">The problem</h2> <p>Warehouses need frequent inventory counts, item retrieval and package inspection, and these are slow and repetitive when done by hand. We designed a hexacopter that flies indoors without GPS, avoids obstacles, picks up a box, checks it for damage, reads its barcode and delivers it. The only instruction it receives is the start command, sent over Wi-Fi to an onboard Raspberry Pi 3 B+.</p> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/hexacopter/hexacopter-cad-480.webp 480w,/assets/img/hexacopter/hexacopter-cad-800.webp 800w,/assets/img/hexacopter/hexacopter-cad-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/hexacopter/hexacopter-cad.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="SolidWorks model of the hexacopter with the adjustable gripper mounted under the frame" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> <div class="caption">SolidWorks model of the hexacopter (550 mm frame) with the two-actuator gripper underneath.</div> <h2 id="platform-and-performance">Platform and performance</h2> <p>The figures below were calculated with eCalc and taken from our submitted design report. After the design round, we also carried out real flight tests; the observations are in the flight testing section below.</p> <table> <thead> <tr> <th> </th> <th>Full load</th> <th>No load</th> </tr> </thead> <tbody> <tr> <td>Weight</td> <td>3156 g (without payload)</td> <td> </td> </tr> <tr> <td>Max payload</td> <td>2300 g</td> <td> </td> </tr> <tr> <td>Average flight time</td> <td>8.4 min</td> <td>15.8 min</td> </tr> <tr> <td>Max tilt</td> <td>40°</td> <td>60°</td> </tr> <tr> <td>Max speed</td> <td>61 km/h</td> <td>84 km/h</td> </tr> <tr> <td>Climb rate</td> <td>5.2 m/s</td> <td>11 m/s</td> </tr> </tbody> </table> <p>Other specifications: 550 mm frame, 10 x 4.5 inch propellers, peak thrust 14,400 g, 14.8 V 4S1P 16000 mAh battery, and a 130° field-of-view camera. The full bill of materials came to about INR 60,000.</p> <h2 id="autonomy-stack">Autonomy stack</h2> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/hexacopter/navigation-architecture-480.webp 480w,/assets/img/hexacopter/navigation-architecture-800.webp 800w,/assets/img/hexacopter/navigation-architecture-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/hexacopter/navigation-architecture.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="Mission architecture" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> <div class="caption">Mission flow: grip the payload, map with SOFT-SLAM, locate and pass through gates, then search for the landing pattern and land.</div> <ul> <li> <strong>Localisation and mapping.</strong> SOFT-SLAM, a stereo visual SLAM method, supplies localisation and a dense map. It is fused with the altimeter and IMU through an Extended Kalman Filter.</li> <li> <strong>Trajectory tracking.</strong> A PID controller tracks the planned trajectory. Its gains were to be obtained in MATLAB simulation and tuned to the payload.</li> <li> <strong>Gate navigation.</strong> Rectangular gates are found with colour segmentation, cluster filtering and centroid estimation. SIFT features are used for tracking between frames.</li> <li> <strong>Obstacle avoidance.</strong> The sensed area is divided into occupancy-grid cells. Rule-based logic sends front, left or right waypoints depending on which neighbouring cells are occupied.</li> <li> <strong>Landing.</strong> The drone searches for a unique pattern on the landing pad and lands on it.</li> </ul> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/hexacopter/software-modules-480.webp 480w,/assets/img/hexacopter/software-modules-800.webp 800w,/assets/img/hexacopter/software-modules-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/hexacopter/software-modules.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="Programming modules" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> <div class="caption">Overview of the software modules (SLAM, gripper adjustment, barcode scanning, damage detection, gate navigation, obstacle avoidance).</div> <h2 id="self-adjusting-gripper">Self-adjusting gripper</h2> <p>Vision-based gripping was my part of the project. The 3D-printed gripper has two independent linear actuators, one per axis, that adjust to the box length and width. An OpenCV pipeline measures the object against a reference of known size. It uses Canny edge detection, closing of gaps in the edges by dilation and erosion, <code class="language-plaintext highlighter-rouge">cv2.findContours</code> for the object outline, and a pixels-per-metric calibration to get real dimensions. The measurements go to the controller, which drives the actuators. We noted that it cannot adjust for box height, and that an electroadhesive gripper would be a future upgrade.</p> <h2 id="warehouse-workflow">Warehouse workflow</h2> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/hexacopter/warehouse-workflow-480.webp 480w,/assets/img/hexacopter/warehouse-workflow-800.webp 800w,/assets/img/hexacopter/warehouse-workflow-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/hexacopter/warehouse-workflow.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="Warehouse operation workflow" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> <div class="caption">Given an item ID and department, the drone scans barcodes row by row, checks the box for damage, picks it up if it is under 2500 g and 20 cm tall, and delivers it. Failures and damage are reported to the mainframe.</div> <p>A downward camera reads QR codes and barcodes (ZBar/pyzbar) to update the database, and a VGG-16 classifier was proposed to detect damaged packages from labelled images.</p> <h2 id="structural-and-design-analysis">Structural and design analysis</h2> <p>The frame and weight distribution were to be optimised with static and dynamic stress analysis (SolidWorks, Autodesk Inventor Nastran), run at maximum thrust with full load.</p> <h2 id="flight-testing">Flight testing</h2> <p>After the design round we flew the hexacopter. These are qualitative observations from those tests.</p> <ul> <li>The drone hovered over objects before picking them up.</li> <li>Obstacle avoidance worked fairly well.</li> <li>The gripper needed a few adjustments during testing and could only grip boxes. Objects with uneven surfaces were out of scope.</li> <li>For wider objects the grip was weaker and the flight became unsteady, which fits the payload and stability limits listed below.</li> </ul> <h2 id="limitations-we-identified">Limitations we identified</h2> <ul> <li>Payload is capped at 2300 g by the motor power limit.</li> <li>The camera is fixed, and its fixed focal length means a loaded drone cannot do surveillance.</li> <li>The stress analysis only covers the maximum-thrust, full-load case.</li> <li>IMU error accumulates over long flights and needs recalibration.</li> <li>Gripper printing depended on 3D printer access during COVID-19.</li> </ul> <h2 id="references">References</h2> <ol> <li>Cvišić et al., SOFT-SLAM, Journal of Field Robotics, 2018.</li> <li>López et al., a multi-sensorial SLAM system for low-cost micro aerial vehicles in GPS-denied environments, Sensors, 2017.</li> <li>Schnipke et al., autonomous navigation of a UAV through a GPS-denied indoor environment with obstacles, AIAA Infotech@Aerospace, 2015.</li> <li>Andert et al., autonomous vision-based helicopter flights through obstacle gates, Journal of Intelligent and Robotic Systems, 2010.</li> </ol> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Debasmita Chatterjee. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-projects",
+          title: "projects",
+          description: "A growing collection of my projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Code for selected research projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-bookshelf",
+          title: "bookshelf",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/books/";
+          },
+        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+        
+          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
+          
+        },
+      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
+        
+          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
+          
+        },
+      },{id: "books-pather-panchali",
+          title: 'Pather Panchali',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/pather_panchali/";
+            },},{id: "projects-cardiac-cine-mri-analysis-and-classification",
+          title: 'Cardiac Cine-MRI Analysis and Classification',
+          description: "University of Warwick (2022)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/cardiac-cine-mri-analysis/";
+            },},{id: "projects-dupe-sim-navigation-on-dynamic-uncertain-terrain",
+          title: 'DUPE-Sim: Navigation on Dynamic, Uncertain Terrain',
+          description: "Sorbonne Université (2024-2026)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/lidar-mapping-robustness/";
+            },},{id: "projects-risk-aware-trajectory-planner",
+          title: 'Risk-Aware Trajectory Planner',
+          description: "IIT Kharagpur (2021)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/risk-aware-trajectory-planner/";
+            },},{id: "projects-haptic-assisted-surgical-simulation",
+          title: 'Haptic-Assisted Surgical Simulation',
+          description: "IIT Kharagpur (2022-2023)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/surgical-haptics-simulator/";
+            },},{id: "projects-vision-based-uav-pursuit-control",
+          title: 'Vision-Based UAV Pursuit Control',
+          description: "University of Alberta (2022)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/uav-pursuit-control/";
+            },},{id: "projects-autonomous-indoor-hexacopter-for-warehouse-operations",
+          title: 'Autonomous Indoor Hexacopter for Warehouse Operations',
+          description: "Flipkart GRiD 2.0 Robotics Challenge (2020)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/warehouse-hexacopter/";
+            },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/cv/", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%64%65%62%75%63%68%61%74%74%32%31%32@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/debasmita-chatterjee-1212", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/debasmita-chatterjee-805366191", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
